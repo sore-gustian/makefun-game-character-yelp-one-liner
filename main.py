@@ -1,4 +1,9 @@
-"""Your Game Character's One-Line Yelp Review of How You Play."""
+"""Your Game Character's One-Line Yelp Review of How You Play.
+
+Star-rating energy up front, one concrete player habit (looting the
+character's own house, lava dives, blaming lag), and the respawn loop
+as the punchline.
+"""
 
 import os
 
